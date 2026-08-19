@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FFWS — Free Fire Tournament</title>
+  <meta name="description" content="FFWS Free Fire Tournament platform">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#">FFWS<span>TOURNAMENT</span></a>
+  <button class="menu" id="menuBtn">☰</button>
+  <nav id="nav">
+    <a href="#home">Home</a>
+    <a href="#tournaments">Tournaments</a>
+    <a href="#leaderboard">Leaderboard</a>
+    <a href="#rules">Rules</a>
+    <a href="#contact">Contact</a>
+  </nav>
+  <button class="login" onclick="openModal('loginModal')">Login</button>
+</header>
+
+<main>
+<section id="home" class="hero">
+  <div class="hero-content">
+    <div class="badge">🔥 LIVE TOURNAMENT PLATFORM</div>
+    <h1>Play. Compete.<br><span>Become Champion.</span></h1>
+    <p>Join professional Free Fire tournaments, compete with squads and climb the FFWS leaderboard.</p>
+    <div class="actions">
+      <a class="btn primary" href="#tournaments">Join Tournament</a>
+      <button class="btn ghost" onclick="openModal('loginModal')">Player Login</button>
+    </div>
+    <div class="stats">
+      <div><b id="players">1,250+</b><small>Players</small></div>
+      <div><b>48+</b><small>Tournaments</small></div>
+      <div><b>₹50K+</b><small>Prize Pool</small></div>
+    </div>
+  </div>
+</section>
+
+<section id="tournaments" class="section">
+  <div class="section-head">
+    <div><p class="eyebrow">COMPETE NOW</p><h2>Upcoming Tournaments</h2></div>
+    <button class="filter active">All</button>
+  </div>
+  <div class="cards" id="tournamentCards"></div>
+</section>
+
+<section id="leaderboard" class="section dark">
+  <p class="eyebrow">TOP PLAYERS</p>
+  <h2>Leaderboard</h2>
+  <div class="table-wrap">
+    <table>
+      <thead><tr><th>#</th><th>Player</th><th>Team</th><th>Points</th><th>Wins</th></tr></thead>
+      <tbody id="leaderboardBody"></tbody>
+    </table>
+  </div>
+</section>
+
+<section id="rules" class="section">
+  <p class="eyebrow">FAIR PLAY</p>
+  <h2>Rules & Guidelines</h2>
+  <div class="rules">
+    <article><b>01</b><h3>Valid Account</h3><p>Use your own valid Free Fire account and registered player details.</p></article>
+    <article><b>02</b><h3>No Cheats</h3><p>Third-party cheats, hacks, scripts and unfair tools are prohibited.</p></article>
+    <article><b>03</b><h3>Match Check-in</h3><p>Players must check in before the scheduled match start time.</p></article>
+    <article><b>04</b><h3>Fair Competition</h3><p>Respect opponents and tournament staff. Disputes are reviewed by admins.</p></article>
+  </div>
+</section>
+
+<section id="contact" class="cta">
+  <h2>Ready to enter the arena?</h2>
+  <p>Create your player account and join the next FFWS tournament.</p>
+  <button class="btn primary" onclick="openModal('loginModal')">Create Account</button>
+</section>
+</main>
+
+<footer>
+  <div><strong>FFWS</strong><p>Free Fire Tournament Platform</p></div>
+  <p>© 2026 FFWS. All rights reserved.</p>
+</footer>
+
+<div class="modal" id="loginModal">
+  <div class="modal-box">
+    <button class="close" onclick="closeModal('loginModal')">×</button>
+    <h2>Player Login</h2>
+    <p class="muted">Demo login for the static GitHub Pages version.</p>
+    <input id="email" type="email" placeholder="Email">
+    <input id="password" type="password" placeholder="Password">
+    <button class="btn primary full" onclick="demoLogin()">Login</button>
+    <p id="loginMessage" class="message"></p>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
